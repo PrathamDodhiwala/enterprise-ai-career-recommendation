@@ -1,16 +1,16 @@
-# 🚀 Enterprise AI Career Recommendation System
+# 🚀 Career Recommendation Dashboard (Streamlit demo)
 
-An enterprise-level AI-powered career analytics and recommendation platform built using Machine Learning and Streamlit.
+A Streamlit career-recommendation demo with skill-gap and salary views. Data is **synthetic**: `train_model.py` generates 5,000 random skill profiles and writes `career_dataset.csv`. Educational project, not a deployed recommendation platform.
 
 ---
 
 # 🚀 Features
 
-- AI Career Recommendation Engine
+- Career recommendation views
 - Skill Gap Analysis
 - Salary Prediction System
 - Resume Readiness Score
-- AI Learning Roadmaps
+- Learning roadmap views
 - Interactive Analytics Dashboard
 - KPI Monitoring
 - Downloadable Reports
@@ -36,7 +36,7 @@ An enterprise-level AI-powered career analytics and recommendation platform buil
 ```bash
 pip install -r requirements.txt
 python train_model.py
-streamlit run app.py
+streamlit run enterprise-ai-career-recommendation.py
 ```
 📊 Dashboard Modules
 Dashboard
@@ -48,24 +48,14 @@ Skill Analysis
 Feature Importance
 Career Trends
 Prediction Engine
-AI career prediction
+Career prediction views
 Salary forecasting
 Resume scoring
 Learning roadmaps
 Reports
 Downloadable reports
 Executive summaries
-AI insights
-🎯 Resume Value
-
-This project demonstrates:
-
-Machine Learning
-Predictive Analytics
-AI Career Intelligence
-Business Intelligence
-Interactive Dashboards
-End-to-End ML Systems
+Insights
 
 👨‍💻 Author
 
